@@ -2,9 +2,9 @@
 
 A stripped-back, high-fidelity chess experience focused on raw aesthetics and volumetric interaction. Built with React, Vite, and Framer Motion.
 
-![Brutalist Chess Gameplay](/Users/ramkumar/.gemini/antigravity/brain/2f02ebbd-0909-4529-b23f-603baeb0ef27/brutallist_chess_final_verification_v2_1770202684077.webp)
+![Brutalist Chess Gameplay](./assets/gameplay.webp)
 
-![Final Board State](/Users/ramkumar/.gemini/antigravity/brain/2f02ebbd-0909-4529-b23f-603baeb0ef27/final_board_state_brutalist_chess_1770202757036.png)
+![Final Board State](./assets/board.png)
 
 ## Design Philosophy
 
@@ -63,3 +63,7 @@ npm run build
 ```
 
 The production-ready assets will be in the `dist/` folder.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
